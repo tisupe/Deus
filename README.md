@@ -1,3 +1,1 @@
-# Deus
-
-initial
+# Development Environment in a Self Hosted Homelab

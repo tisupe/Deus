@@ -1,0 +1,22 @@
+network>
+  <name>default</name>
+  <uuid>4e32e137-f429-4c48-987d-eb273ccdd66f</uuid>
+  <forward mode="nat">
+    <nat>
+      <port start="1024" end="65535"/>
+    </nat>
+  </forward>
+  <bridge name="virbr0" stp="on" delay="0"/>
+  <mac address="52:54:00:0c:69:c0"/>
+  <ip address="192.168.122.1" netmask="255.255.255.0">
+    <dhcp>
+      <range start="192.168.122.2" end="192.168.122.254"/>
+      <host mac="52:54:00:84:99:5a" name="arch_lab0" ip="192.168.122.10"/>
+      <host mac="52:54:00:86:bf:0f" name="arch_lab1" ip="192.168.122.11"/>
+      <host mac="52:54:00:e8:5a:b7" name="arch_lab2" ip="192.168.122.12"/>
+      <host mac="52:54:00:20:23:84" name="arch_lab3" ip="192.168.122.13"/>
+      <host mac="52:54:00:c7:15:04" name="arch_lab4" ip="192.168.122.14"/>
+      <host mac="52:54:00:91:a8:25" name="Deus" ip="192.168.122.99"/>
+    </dhcp>
+  </ip>
+</network>
